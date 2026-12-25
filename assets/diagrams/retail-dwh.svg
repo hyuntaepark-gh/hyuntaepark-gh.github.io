@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">End-to-End Retail Data Warehouse Architecture</title>
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#0f3d5e" letter-spacing="1.2">ARCHITECTURE // DATA ENGINEERING</text>
+  <text x="52" y="92" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0f172a">End-to-End Retail Data Warehouse</text>
+
+  <!-- Stage 1 -->
+  <rect x="52" y="150" width="150" height="120" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="127" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#64748b">SOURCE</text>
+  <text x="127" y="212" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Operational</text>
+  <text x="127" y="232" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Retail Data</text>
+  <text x="127" y="254" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">Raw Staging</text>
+
+  <path d="M202 210 L236 210" stroke="#0f3d5e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="240" y="150" width="150" height="120" rx="8" fill="#e6eef5" stroke="#0f3d5e" stroke-width="1.5"/>
+  <text x="315" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0f3d5e">ETL PIPELINE</text>
+  <text x="315" y="212" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Ingest, Clean</text>
+  <text x="315" y="232" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">&amp; Validate</text>
+  <text x="315" y="254" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0f3d5e">Python · SQL</text>
+
+  <path d="M390 210 L424 210" stroke="#0f3d5e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="428" y="150" width="150" height="120" rx="8" fill="#f8fafc" stroke="#0f3d5e" stroke-width="1.5"/>
+  <text x="503" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0f3d5e">WAREHOUSE</text>
+  <text x="503" y="212" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Star Schema</text>
+  <text x="503" y="232" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Data Model</text>
+  <text x="503" y="254" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#475569">PostgreSQL</text>
+
+  <path d="M578 210 L612 210" stroke="#0f3d5e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect x="616" y="150" width="132" height="120" rx="8" fill="#0f3d5e"/>
+  <text x="682" y="185" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#bfdbfe">ANALYTICS</text>
+  <text x="682" y="212" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="14" font-weight="700" fill="#ffffff">BI Data Marts</text>
+  <text x="682" y="234" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#e2e8f0">&amp; KPI Views</text>
+  <text x="682" y="254" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#bfdbfe">Revenue · Ops</text>
+
+  <!-- Footer legend -->
+  <rect x="52" y="318" width="696" height="68" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="76" y="348" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#475569">CORE LAYERS:</text>
+  <text x="76" y="369" font-family="-apple-system, sans-serif" font-size="13" fill="#0f172a">Ingestion &amp; Validation  ·  Dimensional Star Schema  ·  Analytics-Ready Marts  ·  Customer, Product &amp; Revenue KPIs</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#0f3d5e"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IDC Adversarial Robustness | Hyuntae Park</title>
+  <meta name="description" content="A deep learning research project focused on adversarial attacks, model robustness, and explainable AI." />
+  <link rel="stylesheet" href="../../css/original.css" />
+  <link rel="canonical" href="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/" />
+  <link rel="alternate" hreflang="en" href="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/" />
+  <link rel="alternate" hreflang="ko" href="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/?lang=ko" />
+  <link rel="alternate" hreflang="x-default" href="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/" />
+  <meta property="og:title" content="IDC Adversarial Robustness | Hyuntae Park" />
+  <meta property="og:description" content="A deep learning research project focused on adversarial attacks, model robustness, and explainable AI." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://hyuntaepark-gh.github.io/projects/idc-adversarial-robustness/" />
+  <meta property="og:image" content="https://hyuntaepark-gh.github.io/assets/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../../">HYUNTAE PARK</a>
+
+
+    <details class="language-switcher" data-language-switcher>
+      <summary class="language-button" aria-label="Change language" aria-haspopup="menu" aria-expanded="false">
+        <svg class="language-globe" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M2 8h12"/><path d="M8 2a9 9 0 0 1 0 12"/><path d="M8 2a9 9 0 0 0 0 12"/></svg>
+        <span class="language-label">English</span>
+        <svg class="language-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      </summary>
+      <div class="language-menu" role="menu" aria-label="Language options">
+        <a class="active" aria-current="true" role="menuitem" href="./" lang="en">
+          <span class="language-code">EN</span>
+          <span class="language-name">English</span>
+          <svg class="language-check" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+        </a>
+        <a role="menuitem" href="./?lang=ko" lang="ko" hreflang="ko">
+          <span class="language-code">KO</span>
+          <span class="language-name">한국어</span>
+          <svg class="language-check" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+        </a>
+      </div>
+    </details>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-toggle-lines" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+    </div>
+  </header>
+  <div class="nav-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
+    <div class="nav-overlay-backdrop" data-menu-backdrop aria-hidden="true"></div>
+    <div class="nav-overlay-panel">
+      <div class="nav-overlay-top">
+        <span class="nav-overlay-kicker">Navigation</span>
+        <button type="button" class="nav-overlay-close" data-menu-close aria-label="Close menu">
+          <span>Close</span>
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <nav aria-label="Site navigation">
+        <ul class="nav-overlay-list">
+          <li><a href="../../"><span class="nav-overlay-label">Home</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../projects/" aria-current="page" class="is-current"><span class="nav-overlay-label">Projects</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../experience/"><span class="nav-overlay-label">Experience</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../education/"><span class="nav-overlay-label">Education</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../certifications/"><span class="nav-overlay-label">Certifications</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../tech-stack/"><span class="nav-overlay-label">Tech Stack</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../../contact/"><span class="nav-overlay-label">Contact</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+      <div class="nav-overlay-footer">
+        <div class="nav-overlay-meta">
+          <div class="nav-overlay-social">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/hyuntaepark-gh" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="mailto:hyuntae.park.j@gmail.com">Gmail ↗</a>
+          </div>
+        </div>
+        <div class="nav-overlay-lang" aria-label="Language">
+          <a href="./" lang="en" hreflang="en" aria-current="true" class="is-active">English</a>
+          <span aria-hidden="true">/</span>
+          <a href="./?lang=ko" lang="ko" hreflang="ko">한국어</a>
+        </div>
+      </div>
+    </div>
+  <main id="main">
+    <section class="subpage-hero">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../">Home</a><span>/</span><a href="../">Projects</a><span>/</span><span aria-current="page">IDC Adversarial Robustness</span>
+        </nav>
+        <p class="eyebrow">Adversarial Machine Learning · Case Study</p>
+        <h1>IDC Adversarial Robustness</h1>
+        <p class="hero-copy" style="margin-top:16px;">A deep learning research project focused on adversarial attacks, model robustness, and explainable AI.</p>
+        <div class="project-links" style="margin-top:24px;"><a class="project-link secondary" href="https://github.com/hyuntaepark-gh" target="_blank" rel="noreferrer">View GitHub Profile ↗</a><a class="project-link secondary" href="../">← All Projects</a></div>
+      </div>
+    </section>
+    <section class="case-layout">
+      <div class="wrap">
+        <div class="case-grid">
+          <div class="case-content"><section class="case-section" id="overview"><h2>Overview</h2><p>A deep learning research project focused on adversarial attacks, model robustness, and explainable AI.</p></section><section class="case-section" id="problem"><h2>Problem &amp; Focus</h2><h3 style="margin:18px 0 8px;font-size:15px;">Verified Focus Areas</h3><ul class="case-list"><li>Deep Learning</li><li>Adversarial Attacks</li><li>Model Robustness</li><li>Explainable AI</li></ul></section><section class="case-section" id="implementation"><h2>Implementation</h2><ul class="case-list" style="margin-top:12px;"><li>Verified focus areas listed on the GitHub profile README: Deep Learning, Adversarial Attacks, Model Robustness, and Explainable AI.</li><li>Verified framework reference from the portfolio tech stack: PyTorch.</li></ul></section><section class="case-section" id="limitations"><h2>Current Limitations</h2><p class="note-box">This entry reflects only verified information from the owner&#x27;s public GitHub profile README and portfolio tech stack. Publication year, dedicated repository URL, dataset, model architectures, and evaluation metrics are intentionally omitted until verified.</p></section></div>
+          <aside class="case-sidebar" aria-label="Project metadata"><div class="meta-block"><span class="meta-block-label">Collection</span>Applied Machine Learning &amp; Research</div><div class="meta-block"><span class="meta-block-label">Status</span>In Portfolio</div><div class="meta-block"><span class="meta-block-label">Scope</span>In Portfolio</div><div class="meta-block"><span class="meta-block-label">Technologies</span><div class="stack" style="margin-top:8px;"><span>PyTorch</span><span>Deep Learning</span><span>Adversarial Attacks</span><span>Model Robustness</span><span>Explainable AI</span></div></div><div class="meta-block"><span class="meta-block-label">On This Page</span><nav class="case-contents" aria-label="On this page"><a href="#overview">Overview</a><a href="#problem">Problem &amp; Focus</a><a href="#implementation">Implementation</a><a href="#limitations">Limitations</a></nav></div></aside>
+        </div>
+        <nav class="case-pagination" aria-label="Project navigation"><a href="../epl-team-style-match-prediction/"><span>← Previous Project</span><strong>EPL Team Style Analysis &amp; Match Prediction</strong></a><a href="../applied-ai-research-lab/"><span>Next Project →</span><strong>Applied AI Research Lab</strong></a></nav>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="wrap site-footer-inner">
+      <div class="site-footer-top">
+        <div class="site-footer-brand">
+          <span class="site-footer-name">Hyuntae Park</span>
+          <span class="site-footer-tagline">Business Analytics · Analytics Engineering · Data Analytics</span>
+        </div>
+        <div class="site-footer-social" aria-label="Social and contact links">
+          <a class="site-footer-icon" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM3.56 9h3.55v11.45H3.56V9Z"/></svg>
+          </a>
+          <a class="site-footer-icon" href="https://github.com/hyuntaepark-gh" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12 .7C5.65.7.5 5.85.5 12.2c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.02c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.75 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.16v3.07c0 .3.21.66.79.55a11.51 11.51 0 0 0 7.85-10.91C23.5 5.85 18.35.7 12 .7Z"/></svg>
+          </a>
+          <a class="site-footer-icon" href="mailto:hyuntae.park.j@gmail.com" aria-label="Email Hyuntae Park via Gmail">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="site-footer-bottom">
+        <span class="site-footer-copy">© <span id="year"></span> Hyuntae Park</span>
+        <a class="site-footer-top-link" href="#top" aria-label="Back to top">
+          <span class="site-footer-top-label">Back to top</span>
+          <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12.5v-9M4 7l4-4 4 4"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="../../js/i18n.js"></script>
+  <script src="../../js/original-site.js"></script>
+</body>
+</html>
