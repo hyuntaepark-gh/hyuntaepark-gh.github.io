@@ -840,13 +840,13 @@ window.PORTFOLIO_PROJECTS = [
       "Model Robustness",
       "Explainable AI"
     ],
-    "previewType": "text",
-    "preview": null,
+    "previewType": "image",
+    "preview": "img/projects/idc-adversarial-robustness.png",
     "diagram": null,
     "diagramLabel": null,
     "evidenceImages": [],
-    "githubUrl": null,
-    "githubLabel": null,
+    "githubUrl": "https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness",
+    "githubLabel": "Repository ↗",
     "githubProfileUrl": "https://github.com/hyuntaepark-gh",
     "githubProfileLabel": "View GitHub Profile",
     "liveDemoUrl": null,
@@ -874,21 +874,22 @@ window.PORTFOLIO_PROJECTS = [
     "results": null,
     "businessValue": null,
     "limitations": "This entry reflects only verified information from the owner's public GitHub profile README and portfolio tech stack. Publication year, dedicated repository URL, dataset, model architectures, and evaluation metrics are intentionally omitted until verified.",
-    "coverImage": null,
-    "previewImage": null,
+    "coverImage": "img/projects/idc-adversarial-robustness.png",
+    "previewImage": "img/projects/idc-adversarial-robustness.png",
     "architectureImage": null,
     "galleryImages": [],
     "imageAlt": {
-      "en": "IDC Adversarial Robustness",
-      "ko": "IDC 적대적 공격 강건성 연구"
+      "en": "IDC Adversarial Robustness — final results overview",
+      "ko": "IDC 적대적 공격 강건성 연구 — 최종 결과 요약"
     },
     "isConceptualCover": false,
     "coverSource": {
-      "repository": null,
-      "branch": null,
-      "path": null,
-      "targetLocalPath": null,
-      "status": "unmatched_in_readme"
+      "repository": "https://github.com/hyuntaepark-gh/IDC-Adversarial-Robustness",
+      "branch": "main",
+      "path": "images/FINAL_RESULTS_OVERVIEW.png",
+      "targetLocalPath": "img/projects/idc-adversarial-robustness.png",
+      "rawUrl": "https://raw.githubusercontent.com/hyuntaepark-gh/IDC-Adversarial-Robustness/main/images/FINAL_RESULTS_OVERVIEW.png",
+      "status": "verified_local_copy"
     },
     "resolvedCoverUrl": null,
     "coverResolution": "unresolved"
