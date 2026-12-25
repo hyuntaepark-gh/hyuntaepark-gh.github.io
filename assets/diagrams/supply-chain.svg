@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title">
+  <title id="title">Applied AI &amp; Supply Chain Intelligence Pipeline</title>
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <rect x="24" y="24" width="752" height="402" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="52" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#0f3d5e" letter-spacing="1.2">PIPELINE // APPLIED AI &amp; FORECASTING</text>
+  <text x="52" y="92" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Supply Chain &amp; Predictive Intelligence</text>
+
+  <rect x="52" y="148" width="208" height="128" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="156" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#64748b">SIGNALS</text>
+  <text x="156" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Operational Data</text>
+  <text x="156" y="234" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#475569">Shipments &amp; Demand</text>
+  <text x="156" y="252" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#475569">Feature Preparation</text>
+
+  <path d="M260 212 L292 212" stroke="#0f3d5e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="296" y="148" width="208" height="128" rx="8" fill="#e6eef5" stroke="#0f3d5e" stroke-width="1.5"/>
+  <text x="400" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#0f3d5e">MODELING</text>
+  <text x="400" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="700" fill="#0f172a">Applied ML &amp; AI</text>
+  <text x="400" y="234" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#475569">Time-Series Forecasting</text>
+  <text x="400" y="252" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#475569">Pattern &amp; Style Analysis</text>
+
+  <path d="M504 212 L536 212" stroke="#0f3d5e" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="540" y="148" width="208" height="128" rx="8" fill="#0f3d5e"/>
+  <text x="644" y="182" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#bfdbfe">DECISION SUPPORT</text>
+  <text x="644" y="210" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Visual Intelligence</text>
+  <text x="644" y="234" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#e2e8f0">Capacity &amp; Cost Trade-offs</text>
+  <text x="644" y="252" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" fill="#e2e8f0">Operational Visibility</text>
+
+  <rect x="52" y="324" width="696" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="76" y="351" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#475569">METHODOLOGY:</text>
+  <text x="76" y="371" font-family="-apple-system, sans-serif" font-size="13" fill="#0f172a">Data Preparation  ·  Forecasting &amp; Unsupervised Learning  ·  Evaluation  ·  Decision Support</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#0f3d5e"/>
+    </marker>
+  </defs>
+</svg>

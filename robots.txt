@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /private-drafts/
+Disallow: /archive-redesign/
+
+Sitemap: https://hyuntaepark-gh.github.io/sitemap.xml

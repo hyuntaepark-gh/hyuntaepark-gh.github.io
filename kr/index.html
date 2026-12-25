@@ -4,1224 +4,131 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <title>Hyuntae Park | 데이터 분석 · 애널리틱스 엔지니어 포트폴리오</title>
-  <meta
-    name="description"
-    content="데이터 웨어하우스, KPI 시스템, 비즈니스 인텔리전스, AI 기반 분석 플랫폼을 개발하는 Hyuntae Park의 포트폴리오."
-  />
+  <title>Hyuntae Park | 비즈니스 분석 · 애널리틱스 엔지니어링 · 데이터 분석</title>
+  <meta name="description" content="비즈니스 분석, 애널리틱스 엔지니어링, 데이터 분석을 중심으로 SQL, Python, 데이터 웨어하우스, 비즈니스 인텔리전스 및 응용 AI 프로젝트를 소개하는 Hyuntae Park의 포트폴리오입니다." />
 
-  <meta property="og:title" content="Hyuntae Park | 애널리틱스 엔지니어" />
-  <meta
-    property="og:description"
-    content="데이터 웨어하우스 · 비즈니스 인텔리전스 · SQL 분석 · AI 데이터 제품"
-  />
+  <meta property="og:title" content="Hyuntae Park | 비즈니스 분석 · 애널리틱스 엔지니어링 · 데이터 분석" />
+  <meta property="og:description" content="비즈니스 분석, 애널리틱스 엔지니어링, 데이터 분석을 중심으로 SQL, Python, 데이터 웨어하우스, 비즈니스 인텔리전스 및 응용 AI 프로젝트를 소개하는 Hyuntae Park의 포트폴리오입니다." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hyuntaepark-gh.github.io/" />
+  <meta property="og:url" content="https://hyuntaepark-gh.github.io/kr/" />
   <meta
     property="og:image"
-    content="https://hyuntaepark-gh.github.io/img/portfolio-preview.jpg"
+    content="https://hyuntaepark-gh.github.io/assets/og-card.png"
   />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <style>
-    :root {
-      --bg: #ffffff;
-      --ink: #0b0d12;
-      --muted: #475467;
-      --line: #d9dde4;
-      --blue: #2563eb;
-      --lime: #c8ff4d;
-      --soft: #f5f7fa;
-      --max: 1240px;
-    }
-
-    * { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 78px;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Arial, Helvetica, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .wrap {
-      width: min(var(--max), calc(100% - 48px));
-      margin: 0 auto;
-    }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.94);
-      border-bottom: 1px solid var(--line);
-      backdrop-filter: blur(12px);
-    }
-
-    .topbar-inner {
-      min-height: 68px;
-      display: grid;
-      grid-template-columns: 1fr auto auto;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .brand {
-      font-size: 18px;
-      font-weight: 900;
-      letter-spacing: -0.04em;
-    }
-
-    .nav {
-      display: flex;
-      gap: 22px;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 800;
-      letter-spacing: 0.07em;
-      text-transform: uppercase;
-    }
-
-    .nav a:hover {
-      color: var(--blue);
-    }
-
-
-    .language-switcher {
-      position: relative;
-      justify-self: end;
-    }
-
-    .language-button {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      min-height: 38px;
-      padding: 9px 12px;
-      border: 1px solid var(--line);
-      background: #ffffff;
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-
-    .language-menu {
-      position: absolute;
-      top: calc(100% + 8px);
-      right: 0;
-      z-index: 120;
-      display: none;
-      min-width: 130px;
-      padding: 6px;
-      border: 1px solid var(--line);
-      background: #ffffff;
-      box-shadow: 5px 5px 0 var(--lime);
-    }
-
-    .language-switcher.open .language-menu {
-      display: grid;
-    }
-
-    .language-menu a {
-      padding: 10px 11px;
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 850;
-    }
-
-    .language-menu a:hover,
-    .language-menu a.active {
-      color: var(--ink);
-      background: var(--soft);
-    }
-
-    .button,
-    .project-link {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid var(--ink);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      transition: 150ms ease;
-    }
-
-    .button.dark,
-    .project-link.primary {
-      background: var(--ink);
-      color: #ffffff;
-    }
-
-    .button:hover,
-    .project-link:hover {
-      transform: translateY(-2px);
-      box-shadow: 5px 5px 0 var(--lime);
-    }
-
-    .hero {
-      padding: 68px 0 48px;
-      border-bottom: 1px solid var(--line);
-      background:
-        linear-gradient(180deg, #ffffff 0%, #fbfcff 100%);
-    }
-
-    .hero-grid {
-      display: block;
-    }
-
-    .hero-main {
-      max-width: 980px;
-    }
-
-    .eyebrow,
-    .section-label {
-      margin: 0 0 17px;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-    }
-
-    h1 {
-      margin: 0;
-      max-width: none;
-      font-size: clamp(66px, 8.5vw, 120px);
-      line-height: 0.87;
-      letter-spacing: -0.08em;
-      font-weight: 900;
-    }
-
-    h1 span {
-      display: block;
-      color: var(--blue);
-    }
-
-    .hero-copy {
-      max-width: 790px;
-      margin: 26px 0 0;
-      color: var(--muted);
-      font-size: 19px;
-      line-height: 1.7;
-    }
-
-    .hero-copy strong {
-      color: var(--ink);
-    }
-
-
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-top: 22px;
-    }
-
-    .hero-meta-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      min-height: 36px;
-      padding: 8px 12px;
-      border: 1px solid var(--line);
-      background: #ffffff;
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.055em;
-      text-transform: uppercase;
-    }
-
-    .hero-meta-item.available {
-      border-color: var(--lime);
-      background: var(--lime);
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #16864b;
-      box-shadow: 0 0 0 4px rgba(22, 134, 75, 0.12);
-    }
-
-    #projects .section-grid {
-      padding-top: 54px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 28px;
-    }
-
-    .social-link {
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 10px 17px;
-      border: 1px solid transparent;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.045em;
-      text-transform: uppercase;
-      transition:
-        transform 150ms ease,
-        box-shadow 150ms ease,
-        background-color 150ms ease,
-        border-color 150ms ease;
-    }
-
-    .social-link:hover,
-    .resume-link:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
-    }
-
-    .social-icon {
-      width: 17px;
-      height: 17px;
-      flex: 0 0 17px;
-    }
-
-    .social-icon-fill {
-      fill: currentColor;
-    }
-
-    .social-arrow {
-      margin-left: 1px;
-      font-size: 13px;
-      line-height: 1;
-    }
-
-    .social-link.linkedin {
-      border-color: #0a66c2;
-      background: #0a66c2;
-      color: #ffffff;
-    }
-
-    .social-link.linkedin:hover {
-      background: #0959a8;
-      border-color: #0959a8;
-    }
-
-    .social-link.github {
-      border-color: #24292f;
-      background: #24292f;
-      color: #ffffff;
-    }
-
-    .social-link.github:hover {
-      background: #111418;
-      border-color: #111418;
-    }
-
-    .social-link.email {
-      border-color: #ea4335;
-      background: #ffffff;
-      color: #c5221f;
-    }
-
-    .social-link.email:hover {
-      background: #fff5f4;
-      border-color: #c5221f;
-    }
-
-    .resume-link {
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 10px 17px;
-      border: 1px solid rgba(255, 255, 255, 0.45);
-      border-radius: 999px;
-      background: transparent;
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      transition:
-        transform 150ms ease,
-        box-shadow 150ms ease,
-        border-color 150ms ease,
-        background-color 150ms ease;
-    }
-
-    .resume-link:hover {
-      border-color: #ffffff;
-      background: rgba(255, 255, 255, 0.08);
-    }
-
-    .button {
-      min-height: 46px;
-      padding: 12px 16px;
-    }
-
-    section {
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-grid {
-      display: grid;
-      grid-template-columns: 190px 1fr;
-      gap: 48px;
-      padding: 68px 0;
-    }
-
-    .section-label {
-      position: sticky;
-      top: 100px;
-      align-self: start;
-    }
-
-    .section-title {
-      margin: 0 0 16px;
-      max-width: 850px;
-      font-size: clamp(42px, 5vw, 68px);
-      line-height: 0.98;
-      letter-spacing: -0.06em;
-    }
-
-    .section-intro {
-      max-width: 720px;
-      margin: 0 0 26px;
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.7;
-    }
-
-    .projects-list {
-      border-top: 1px solid var(--ink);
-    }
-
-    .project {
-      display: grid;
-      grid-template-columns: 70px minmax(0, 1fr) 340px;
-      gap: 30px;
-      padding: 26px 0;
-      border-bottom: 1px solid var(--line);
-      align-items: start;
-    }
-
-    .project-index {
-      color: var(--blue);
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 0.12em;
-    }
-
-    .project-title {
-      margin: 0;
-      font-size: 31px;
-      line-height: 1.08;
-      letter-spacing: -0.045em;
-    }
-
-    .project-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .meta-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      min-height: 28px;
-      padding: 6px 10px;
-      border: 1px solid transparent;
-      border-radius: 999px;
-      font-size: 10px;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      line-height: 1;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .meta-icon {
-      width: 13px;
-      height: 13px;
-      flex: 0 0 13px;
-      fill: currentColor;
-    }
-
-    .meta-type {
-      color: #174ea6;
-      background: #e8f0fe;
-      border-color: #aecbfa;
-    }
-
-    .meta-scope {
-      color: #6941c6;
-      background: #f1ebff;
-      border-color: #d6c7ff;
-    }
-
-    .meta-year {
-      color: #087443;
-      background: #e9f9f1;
-      border-color: #a9e5c8;
-    }
-
-    .project-copy {
-      max-width: 670px;
-      margin: 16px 0 0;
-      color: var(--muted);
-      line-height: 1.68;
-    }
-
-    .project-copy,
-    .project-points,
-    .strength-description,
-    .career-description,
-    .education-degree,
-    .section-intro,
-    .contact-copy {
-      color: #475467;
-    }
-
-    .project-points {
-      display: grid;
-      gap: 5px;
-      margin: 15px 0 0;
-      padding: 0;
-      list-style: none;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.55;
-    }
-
-    .project-points li::before {
-      content: "— ";
-      color: var(--blue);
-      font-weight: 900;
-    }
-
-    .stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: 17px;
-    }
-
-    .stack span {
-      padding: 7px 9px;
-      border: 1px solid var(--line);
-      background: var(--soft);
-      font-size: 11px;
-      font-weight: 900;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 19px;
-    }
-
-    .project-link {
-      min-height: 42px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      transition:
-        transform 150ms ease,
-        box-shadow 150ms ease,
-        background-color 150ms ease,
-        border-color 150ms ease;
-    }
-
-    .project-link:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
-    }
-
-    .project-link:focus-visible {
-      outline: 3px solid var(--blue);
-      outline-offset: 3px;
-    }
-
-    .project-link {
-      gap: 8px;
-    }
-
-    .project-button-icon {
-      width: 15px;
-      height: 15px;
-      flex: 0 0 15px;
-      fill: currentColor;
-    }
-
-    .project-thumb {
-      position: relative;
-      overflow: hidden;
-      min-height: 215px;
-      border: 1px solid var(--line);
-      background: var(--soft);
-    }
-
-    .project-image-link {
-      position: relative;
-      z-index: 2;
-      display: block;
-      width: 100%;
-      height: 215px;
-      overflow: hidden;
-      background: #ffffff;
-      cursor: zoom-in;
-    }
-
-    .project-image-link::after {
-      content: "이미지 크게 보기 ↗";
-      position: absolute;
-      right: 10px;
-      bottom: 10px;
-      z-index: 3;
-      padding: 7px 9px;
-      border-radius: 999px;
-      background: rgba(11, 13, 18, 0.88);
-      color: #ffffff;
-      font-size: 10px;
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      opacity: 0;
-      transform: translateY(5px);
-      transition:
-        opacity 160ms ease,
-        transform 160ms ease;
-      pointer-events: none;
-    }
-
-    .project-image-link:hover::after,
-    .project-image-link:focus-visible::after {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .project-image-link:focus-visible {
-      outline: 3px solid var(--blue);
-      outline-offset: 3px;
-    }
-
-    .project-image {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      height: 215px;
-      display: block;
-      background: #ffffff;
-      transition: transform 180ms ease;
-    }
-
-    .project-image-link:hover .project-image,
-    .project-image-link:focus-visible .project-image {
-      transform: scale(1.035);
-    }
-
-    /* Product UI: crop tightly around the dashboard. */
-    .project-image-baseball {
-      object-fit: cover;
-      object-position: center top;
-    }
-
-    /* Architecture diagram: preserve the complete pipeline. */
-    .project-image-retail {
-      object-fit: contain;
-      object-position: center;
-      padding: 10px;
-    }
-
-    /* Emphasize the natural-language request and executive response. */
-    .project-image-ai {
-      object-fit: cover;
-      object-position: center 68%;
-    }
-
-    /* Keep cohort rows and m0–m6 columns prominent. */
-    .project-image-olist {
-      object-fit: cover;
-      object-position: center top;
-    }
-
-    .thumb-fallback {
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      display: grid;
-      place-items: center;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-    }
-
-    .strength-list {
-      border-top: 1px solid var(--ink);
-    }
-
-    .strength-row {
-      display: grid;
-      grid-template-columns: 70px 230px 1fr;
-      gap: 26px;
-      padding: 26px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .strength-number {
-      color: var(--blue);
-      font-weight: 900;
-    }
-
-    .strength-name {
-      font-size: 22px;
-      font-weight: 900;
-      letter-spacing: -0.035em;
-    }
-
-    .strength-description {
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .career-list {
-      border-top: 1px solid var(--ink);
-    }
-
-    .career-row {
-      display: grid;
-      grid-template-columns: 220px 1fr 130px;
-      gap: 28px;
-      padding: 27px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-
-    .career-company-block {
-      display: flex;
-      align-items: flex-start;
-      gap: 16px;
-    }
-
-    .career-logo-wrap {
-      width: 68px;
-      height: 68px;
-      flex: 0 0 68px;
-      display: grid;
-      place-items: center;
-      overflow: hidden;
-      border: 1px solid var(--line);
-      background: #ffffff;
-    }
-
-    .career-logo {
-      width: 56px;
-      height: 56px;
-      object-fit: contain;
-    }
-
-    .career-company-copy {
-      min-width: 0;
-    }
-
-    .career-company {
-      font-size: 22px;
-      font-weight: 900;
-      letter-spacing: -0.035em;
-    }
-
-    .career-company-note {
-      display: block;
-      margin-top: 4px;
-      color: var(--blue);
-      font-size: 15px;
-      font-weight: 900;
-      letter-spacing: -0.01em;
-    }
-
-    .career-role-title {
-      display: block;
-      margin-top: 13px;
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 800;
-      line-height: 1.55;
-    }
-
-    .career-description {
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .career-focus {
-      color: var(--ink);
-      font-size: 13px;
-      font-weight: 900;
-      letter-spacing: 0.045em;
-      text-transform: uppercase;
-    }
-
-    .career-highlights {
-      display: grid;
-      gap: 8px;
-      margin: 13px 0 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .career-highlights li {
-      position: relative;
-      padding-left: 18px;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.62;
-    }
-
-    .career-highlights li::before {
-      content: "—";
-      position: absolute;
-      left: 0;
-      color: var(--blue);
-      font-weight: 900;
-    }
-
-    .career-period {
-      text-align: right;
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .skills-cloud {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      max-width: 900px;
-    }
-
-    .skill {
-      padding: 11px 14px;
-      border: 1px solid var(--ink);
-      font-size: 13px;
-      font-weight: 900;
-    }
-
-    .skill:nth-child(3n + 1) {
-      background: var(--lime);
-    }
-
-    .skill:nth-child(3n + 2) {
-      background: #dce8ff;
-    }
-
-    .skill:nth-child(3n) {
-      background: #efe8ff;
-    }
-
-    .education-list {
-      border-top: 1px solid var(--ink);
-    }
-
-    .education-row {
-      display: grid;
-      grid-template-columns: 72px 1fr;
-      gap: 22px;
-      align-items: center;
-      padding: 25px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .education-logo {
-      width: 64px;
-      height: 64px;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
-      background: #ffffff;
-    }
-
-    .education-logo img {
-      width: 44px;
-      height: 44px;
-      object-fit: contain;
-    }
-
-    .education-name {
-      font-size: 24px;
-      font-weight: 900;
-      letter-spacing: -0.035em;
-    }
-
-    .education-degree {
-      margin-top: 6px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .contact {
-      background: var(--ink);
-      color: #ffffff;
-    }
-
-    .contact .section-label {
-      color: var(--lime);
-    }
-
-    .contact-title {
-      margin: 0;
-      max-width: 850px;
-      font-size: clamp(50px, 6vw, 88px);
-      line-height: 0.94;
-      letter-spacing: -0.07em;
-    }
-
-    .contact-copy {
-      max-width: 650px;
-      margin: 22px 0 0;
-      color: #aab4c2;
-      font-size: 17px;
-      line-height: 1.7;
-    }
-
-    .contact-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 28px;
-    }
-
-    .contact-actions a:not(.social-link):not(.resume-link) {
-      padding: 12px 16px;
-      border: 1px solid rgba(255, 255, 255, 0.4);
-      font-size: 12px;
-      font-weight: 900;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-
-    .footer {
-      background: var(--ink);
-      color: #7f8895;
-      padding: 0 0 32px;
-      font-size: 13px;
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      padding-top: 23px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    @media (max-width: 980px) {
-      .topbar-inner {
-        grid-template-columns: 1fr auto;
+  <script>
+    try {
+      const visit = "portfolio-intro";
+      if (!sessionStorage.getItem(visit) && !location.hash &&
+          matchMedia("(prefers-reduced-motion: no-preference)").matches &&
+          performance.getEntriesByType("navigation")[0]?.type === "navigate") {
+        sessionStorage.setItem(visit, "seen");
+        document.documentElement.dataset.intro = "";
       }
-
-      .nav {
-        display: none;
-      }
-
-      .language-button {
-        min-height: 36px;
-        padding: 8px 10px;
-      }
-
-      .hero-grid,
-      .section-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section-label {
-        position: static;
-      }
-
-      .quick-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .project {
-        grid-template-columns: 60px 1fr;
-      }
-
-      .project-thumb {
-        grid-column: 2;
-      }
-
-      .career-row {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-
-      .career-company-block {
-        gap: 14px;
-      }
-
-      .career-logo-wrap {
-        width: 62px;
-        height: 62px;
-        flex-basis: 62px;
-      }
-
-      .career-logo {
-        width: 50px;
-        height: 50px;
-      }
-
-      .career-period {
-        text-align: left;
-      }
+    } catch {
+      // The homepage remains visible when session storage is unavailable.
     }
-
-    @media (max-width: 640px) {
-      .wrap {
-        width: min(100% - 28px, var(--max));
-      }
-
-      .hero {
-        padding: 48px 0 38px;
-      }
-
-      .hero-meta {
-        align-items: stretch;
-      }
-
-      .hero-meta-item {
-        width: fit-content;
-      }
-
-
-      h1 {
-        font-size: clamp(54px, 17vw, 76px);
-      }
-
-      .section-grid {
-        padding: 60px 0;
-      }
-
-      .project {
-        grid-template-columns: 1fr;
-      }
-
-      .project-thumb {
-        grid-column: 1;
-      }
-
-      .strength-row {
-        grid-template-columns: 46px 1fr;
-      }
-
-      .strength-description {
-        grid-column: 2;
-      }
-
-      .contact-title {
-        font-size: clamp(46px, 15vw, 68px);
-      }
-
-      .footer-inner {
-        flex-direction: column;
-      }
-    }
-
-    /* Tech Stack: compact, accessible icon cards grouped by practice area. */
-    .tech-icon-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
-    .tech-groups { border-top: 1px solid var(--ink); padding-top: 27px; display: grid; gap: 28px; }
-    .tech-group-heading { margin: 0 0 13px; color: var(--ink); font-size: 14px; font-weight: 900; letter-spacing: -0.01em; }
-    .tech-items { display: flex; flex-wrap: wrap; gap: 10px; }
-    .tech-chip { display: inline-flex; gap: 10px; align-items: center; min-height: 52px; padding: 8px 13px 8px 9px; border: 1px solid var(--line); background: #fff; border-radius: 10px; font-size: 13px; font-weight: 800; line-height: 1.35; color: var(--ink); transition: border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease; }
-    .tech-chip:hover { transform: translateY(-2px); border-color: #a8bbd7; box-shadow: 0 5px 0 #eff3f8; }
-    .tech-icon-box { width: 34px; height: 34px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 34px; border-radius: 8px; background: #f3f6fb; }
-    .tech-icon { display: block; width: 21px; height: 21px; color: var(--blue); }
-    .tech-chip--python .tech-icon { color: #3776ab; }
-    .tech-chip--sql .tech-icon { color: #155bb3; }
-    .tech-chip--postgres .tech-icon { color: #336791; }
-    .tech-chip--etl .tech-icon { color: #7b4dc5; }
-    .tech-chip--model .tech-icon { color: #6941c6; }
-    .tech-chip--star .tech-icon { color: #d08b00; }
-    .tech-chip--rest .tech-icon { color: #246baf; }
-    .tech-chip--fastapi .tech-icon { color: #009688; }
-    .tech-chip--react .tech-icon { color: #1596c2; }
-    .tech-chip--streamlit .tech-icon { color: #ef4b55; }
-    .tech-chip--llm .tech-icon { color: #7d5bd5; }
-    .tech-chip--github .tech-icon { color: #24292f; }
-    .tech-chip--kpi .tech-icon { color: #b47700; }
-    .tech-chip--powerbi .tech-icon { color: #e0ac08; }
-    .tech-chip--tableau .tech-icon { color: #326a9c; }
-    @media (max-width: 640px) {
-      .tech-groups { gap: 24px; padding-top: 22px; }
-      .tech-items { gap: 8px; }
-      .tech-chip { min-height: 47px; padding: 7px 10px 7px 7px; font-size: 12px; gap: 8px; }
-      .tech-icon-box { width: 29px; height: 29px; flex-basis: 29px; }
-      .tech-icon { width: 18px; height: 18px; }
-    }
-
-    /* Complete Tech Stack icon system; five sections, responsive chips. */
-    #skills .tech-groups { gap: 29px; }
-    #skills .tech-group-heading { margin-bottom: 12px; font-size: 14px; }
-    #skills .tech-chip { --tech-color: #2563eb; min-height: 47px; padding: 7px 12px 7px 7px; gap: 9px; border-radius: 8px; font-size: 12px; font-weight: 800; white-space: nowrap; }
-    #skills .tech-icon-box { width: 31px; height: 31px; flex-basis: 31px; background: color-mix(in srgb, var(--tech-color) 10%, white); border-radius: 7px; }
-    #skills .tech-icon { width: 21px; height: 21px; color: var(--tech-color); }
-    #skills .tech-chip:hover { border-color: var(--tech-color); box-shadow: 0 3px 0 color-mix(in srgb, var(--tech-color) 16%, white); }
-    @media (max-width: 640px) {
-      #skills .tech-groups { gap: 24px; }
-      #skills .tech-chip { min-height: 42px; padding: 6px 10px 6px 6px; font-size: 11px; gap: 7px; }
-      #skills .tech-icon-box { width: 27px; height: 27px; flex-basis: 27px; }
-      #skills .tech-icon { width: 18px; height: 18px; }
-    }
-  
-    /* Project technology chips: visual language matches the Tech Stack icon system. */
-    .stack { gap: 8px; }
-    .stack .project-tech-chip {
-      --tech-color: #2563eb;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      min-height: 34px;
-      padding: 5px 10px 5px 5px;
-      border: 1px solid var(--line);
-      border-radius: 7px;
-      background: #fff;
-      color: var(--ink);
-      line-height: 1.2;
-      font-size: 11px;
-      font-weight: 800;
-      white-space: nowrap;
-      transition: border-color 150ms ease, transform 150ms ease;
-    }
-    .stack .project-tech-chip:hover {
-      border-color: var(--tech-color);
-      transform: translateY(-1px);
-    }
-    .project-tech-icon-box {
-      width: 23px;
-      height: 23px;
-      flex: 0 0 23px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 5px;
-      background: color-mix(in srgb, var(--tech-color) 10%, white);
-    }
-    .project-tech-icon {
-      width: 16px;
-      height: 16px;
-      display: block;
-      color: var(--tech-color);
-    }
-    .stack .project-tech-name { font: inherit; }
-    /* Keep the education grid intact if a logo image is missing. */
-    .education-logo { position: relative; }
-    .education-logo::before {
-      content: attr(data-fallback);
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      font-size: 24px;
-      font-weight: 900;
-      color: #245e9a;
-    }
-    .education-logo--rutgers::before { color: #cc0033; }
-    .education-logo img { position: relative; z-index: 1; background: #fff; }
-    .education-name-cuny {
-      font-size: clamp(18px, 2.25vw, 23px);
-      line-height: 1.2;
-      overflow-wrap: break-word;
-    }
-    @media (max-width: 640px) {
-      .stack .project-tech-chip { font-size: 10px; min-height: 32px; gap: 6px; padding: 4px 8px 4px 4px; }
-      .project-tech-icon-box { width: 21px; height: 21px; flex-basis: 21px; }
-      .project-tech-icon { width: 15px; height: 15px; }
-      .education-name-cuny { font-size: 18px; }
-    }
-  </style>
+  </script>
+  <link rel="stylesheet" href="../css/original.css" />
+  <link rel="canonical" href="https://hyuntaepark-gh.github.io/kr/" />
+  <link rel="alternate" hreflang="en" href="https://hyuntaepark-gh.github.io/" />
+  <link rel="alternate" hreflang="ko" href="https://hyuntaepark-gh.github.io/kr/" />
+  <link rel="alternate" hreflang="x-default" href="https://hyuntaepark-gh.github.io/" />
 </head>
 
-<body>
+<body class="page-home">
+  <a class="skip-link" href="#top">본문 바로가기</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="#top">HYUNTAE PARK</a>
 
-      <nav class="nav">
-        <a href="#projects">프로젝트</a>
-        <a href="#strength">전문 분야</a>
-        <a href="#career">경력</a>
-        <a href="#education">학력</a>
-        <a href="#skills">기술 스택</a>
-      </nav>
-
-      <div class="language-switcher" id="languageSwitcher">
-        <button
-          class="language-button"
-          id="languageButton"
-          type="button"
-          aria-expanded="false"
-          aria-haspopup="true"
-        >
-          한국어 ▾
-        </button>
-
-        <div class="language-menu" role="menu">
-          <a href="/">English</a>
-          <a class="active" href="/kr/">한국어</a>
-        </div>
+      <details class="language-switcher" data-language-switcher>
+      <summary class="language-button" aria-label="언어 변경" aria-haspopup="menu" aria-expanded="false">
+        <svg class="language-globe" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M2 8h12"/><path d="M8 2a9 9 0 0 1 0 12"/><path d="M8 2a9 9 0 0 0 0 12"/></svg>
+        <span class="language-label">한국어</span>
+        <svg class="language-chevron" viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      </summary>
+      <div class="language-menu" role="menu" aria-label="언어 선택">
+        <a role="menuitem" href="../" lang="en" hreflang="en">
+          <span class="language-code">EN</span>
+          <span class="language-name">English</span>
+          <svg class="language-check" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+        </a>
+        <a class="active" aria-current="true" role="menuitem" href="./" lang="ko">
+          <span class="language-code">KO</span>
+          <span class="language-name">한국어</span>
+          <svg class="language-check" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5"/></svg>
+        </a>
       </div>
+    </details>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false" aria-label="전체 메뉴 열기">
+        <span class="menu-toggle-lines" aria-hidden="true"></span>
+        <span>메뉴</span>
+      </button>
+
     </div>
   </header>
 
+  <div class="nav-overlay" id="site-menu" role="dialog" aria-modal="true" aria-label="전체 메뉴" hidden>
+    <div class="nav-overlay-backdrop" data-menu-backdrop aria-hidden="true"></div>
+    <div class="nav-overlay-panel">
+      <div class="nav-overlay-top">
+        <span class="nav-overlay-kicker">탐색</span>
+        <button type="button" class="nav-overlay-close" data-menu-close aria-label="메뉴 닫기">
+          <span>닫기</span>
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+      <nav aria-label="전체 메뉴">
+        <ul class="nav-overlay-list">
+          <li><a href="./" aria-current="page" class="is-current"><span class="nav-overlay-label">홈</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../projects/?lang=ko"><span class="nav-overlay-label">프로젝트</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../experience/?lang=ko"><span class="nav-overlay-label">경력</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../education/?lang=ko"><span class="nav-overlay-label">학력</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../certifications/?lang=ko"><span class="nav-overlay-label">자격증</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../tech-stack/?lang=ko"><span class="nav-overlay-label">기술 스택</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+          <li><a href="../contact/?lang=ko"><span class="nav-overlay-label">연락처</span><span class="nav-overlay-arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </nav>
+      <div class="nav-overlay-footer">
+        <div class="nav-overlay-meta">
+          <div class="nav-overlay-social">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/hyuntaepark-gh" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="mailto:hyuntae.park.j@gmail.com">Gmail ↗</a>
+          </div>
+        </div>
+        <div class="nav-overlay-lang" aria-label="Language">
+          <a href="../" lang="en" hreflang="en">English</a>
+          <span aria-hidden="true">/</span>
+          <a href="./" lang="ko" hreflang="ko" aria-current="true" class="is-active">한국어</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <main id="top">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-main">
-          <p class="eyebrow">애널리틱스 엔지니어 · 비즈니스 인텔리전스 · 데이터 제품</p>
-
-          <h1>
-            HYUNTAE
-            <span>PARK</span>
+    <section class="hero hero-stage" data-scene="hero">
+      <div class="wrap hero-shell">
+        <div class="hero-top-row">
+          <div class="hero-identity">
+            <p class="eyebrow">비즈니스 분석 · 애널리틱스 엔지니어링 · 데이터 분석</p>
+            <h1>
+            <span class="hero-name-first">HYUNTAE</span>
+            <span class="hero-name-last">PARK</span>
           </h1>
+          </div>
 
-          <p class="hero-copy">
-            기업이 운영 데이터를 신뢰할 수 있는 비즈니스 의사결정으로 연결할 수 있도록
-            <strong>데이터 웨어하우스, KPI 시스템, SQL 분석 및 AI 기반 데이터 제품</strong>을 개발합니다.
+          <div class="hero-editorial-aside">
+            <div class="hero-rule" aria-hidden="true"></div>
+            <p class="hero-copy">
+            SQL, Python, 비즈니스 인텔리전스 및 응용 AI를 활용하여 복잡한 데이터를 <strong>실행 가능한 비즈니스 인사이트, 신뢰할 수 있는 분석 시스템, 지능형 의사결정 솔루션</strong>으로 전환합니다.
           </p>
+          </div>
+        </div>
 
+        <div class="hero-bottom-bar">
           <div class="hero-meta" aria-label="근무 가능 시기 및 지역">
             <span class="hero-meta-item available">
               <span class="status-dot" aria-hidden="true"></span>
@@ -1232,7 +139,6 @@
               뉴욕 / 뉴저지 / 원격
             </span>
           </div>
-
           <div class="hero-actions">
             <a
               class="social-link linkedin"
@@ -1268,28 +174,45 @@
               <span class="social-arrow">↗</span>
             </a>
           </div>
+          <a class="hero-scroll-cue" href="#projects">
+            <span>스크롤하여 탐색</span>
+            <span class="hero-scroll-line" aria-hidden="true"></span>
+          </a>
         </div>
       </div>
     </section>
 
-    <section id="projects">
+    <div class="kinetic-marquee" aria-hidden="true">
+      <div class="kinetic-marquee-track">
+        <span>데이터 웨어하우스</span><b>·</b>
+        <span>SQL 분석</span><b>·</b>
+        <span>비즈니스 인텔리전스</span><b>·</b>
+        <span>AI 데이터 제품</span><b>·</b>
+        <span>데이터 웨어하우스</span><b>·</b>
+        <span>SQL 분석</span><b>·</b>
+        <span>비즈니스 인텔리전스</span><b>·</b>
+        <span>AI 데이터 제품</span><b>·</b>
+      </div>
+    </div>
+
+    <section id="projects" data-scene="01">
       <div class="wrap section-grid">
         <div class="section-label">01 / 프로젝트</div>
 
         <div>
           <h2 class="section-title">주요 프로젝트.</h2>
+          <p class="section-intro"><a class="project-link secondary" href="../projects/?lang=ko">전체 프로젝트 보기 →</a></p>
           <p class="section-intro">
             데이터 엔지니어링, 비즈니스 인텔리전스, 애널리틱스 엔지니어링 및 AI 기반 제품 개발 역량을 보여주는 주요 프로젝트입니다.
           </p>
 
-          <div class="projects-list">
+                    <div class="projects-list">
+
 <article class="project">
               <div class="project-index">01</div>
 
               <div>
-                <h3 class="project-title">
-                  실시간 야구 운영·분석 플랫폼
-                </h3>
+                <h3 class="project-title">실시간 야구 데이터 분석 <span class="project-title-sub">Baseball Live Analytics</span></h3>
 
                 <div class="project-meta">
                   <span class="meta-badge meta-type">
@@ -1343,6 +266,7 @@
                 </svg>
                 <span>라이브 데모 ↗</span>
                   </a>
+                <a class="project-link secondary" href="../projects/baseball-live-analytics/?lang=ko">사례 연구 보기 →</a>
                 </div>
               </div>
 
@@ -1368,13 +292,7 @@
 
                     class="project-image project-image-baseball"
 
-                    loading="lazy"
-
-                    onload="this.closest('.project-thumb').querySelector('.thumb-fallback').style.display='none';"
-
-                    onerror="this.closest('.project-image-link').style.display='none';"
-
-                  />
+                    loading="lazy" decoding="async" width="1400" height="1042" />
 
                 </a>
                 <div class="thumb-fallback">실시간 분석</div>
@@ -1385,9 +303,69 @@
               <div class="project-index">02</div>
 
               <div>
-                <h3 class="project-title">
-                  엔드투엔드 리테일 데이터 웨어하우스·분석
-                </h3>
+                <h3 class="project-title">AI 기반 물류 출하량 예측 <span class="project-title-sub">Warehouse Shipment Forecasting</span></h3>
+
+                <div class="project-meta">
+                  <span class="meta-badge meta-type">
+                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 0h6v6h-6v-6Z"/>
+                  </svg>
+                    <span>시계열 예측</span>
+                  </span>
+
+                  <span class="meta-badge meta-scope">
+                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0H5Z"/>
+                  </svg>
+                    <span>개인 프로젝트</span>
+                  </span>
+
+                  <span class="meta-badge meta-year">
+                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2Zm13 8H4v10h16V10ZM4 8h16V6H4v2Z"/>
+                  </svg>
+                    <span>2026</span>
+                  </span>
+                </div>
+
+                <p class="project-copy">
+                  롤링 백테스트와 나이브 기준선 비교를 통해 과거 물류창고 주문 수요를 예측하는 시계열 분석 프로젝트입니다.
+                </p>
+
+                <ul class="project-points">
+                  <li>과거 주별 수요 데이터를 기반으로 롤링 1주 예측값 생성</li>
+                  <li>2016년 동일 51주 구간에서 XGBoost와 나이브 기준선 비교</li>
+                  <li>출하 계획 및 비용 인식 물류 운영 의사결정을 지원하는 지표 구성</li>
+                </ul>
+
+                <div class="stack" aria-label="Project technologies">
+                  <div class="project-tech-chip" style="--tech-color:#3776ab"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-python"></use></svg></div><b class="project-tech-name">Python</b></div>
+                  <div class="project-tech-chip" style="--tech-color:#895bd1"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-ml"></use></svg></div><b class="project-tech-name">Forecasting</b></div>
+                  <div class="project-tech-chip" style="--tech-color:#a87403"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-kpi"></use></svg></div><b class="project-tech-name">Analytics</b></div>
+                </div>
+
+                <div class="project-links">
+                  <a class="project-link primary" href="https://ai-warehouse-shipment-forecasting.onrender.com/" target="_blank" rel="noreferrer">
+                    <svg class="project-button-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.7 6.1 5.8 3.9-5.8 3.9V8.1Z"/>
+                    </svg>
+                    <span>라이브 데모 ↗</span>
+                  </a>
+                  <a class="project-link secondary" href="../projects/ai-warehouse-shipment-forecasting/?lang=ko">사례 연구 보기 →</a>
+                </div>
+              </div>
+
+              <div class="project-thumb">
+                <a class="project-image-link" href="https://raw.githubusercontent.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting/main/images/01_Web_Application_Overview.png" target="_blank" rel="noopener noreferrer" aria-label="AI 물류창고 출하 수요 예측 전체 크기 이미지 열기 (새 탭)"><img src="https://raw.githubusercontent.com/hyuntaepark-gh/Ai-Warehouse-Shipment-Forecasting/main/images/01_Web_Application_Overview.png" alt="AI 기반 물류 출하량 예측 개념적 파이프라인 다이어그램 (실제 화면 캡처 아님)" class="project-image" loading="lazy" decoding="async" /></a>
+                <div class="thumb-fallback">Shipment Forecasting</div>
+              </div>
+            </article>
+
+<article class="project">
+              <div class="project-index">03</div>
+
+              <div>
+                <h3 class="project-title">엔드투엔드 리테일 데이터 웨어하우스 <span class="project-title-sub">End-to-End Retail Data Warehouse</span></h3>
 
                 <div class="project-meta">
                   <span class="meta-badge meta-type">
@@ -1441,6 +419,7 @@
                 </svg>
                 <span>GitHub 저장소 ↗</span>
                   </a>
+                <a class="project-link secondary" href="../projects/end-to-end-retail-data-warehouse/?lang=ko">사례 연구 보기 →</a>
                 </div>
               </div>
 
@@ -1466,13 +445,7 @@
 
                     class="project-image project-image-retail"
 
-                    loading="lazy"
-
-                    onload="this.closest('.project-thumb').querySelector('.thumb-fallback').style.display='none';"
-
-                    onerror="this.closest('.project-image-link').style.display='none';"
-
-                  />
+                    loading="lazy" decoding="async" width="561" height="831" />
 
                 </a>
                 <div class="thumb-fallback">웨어하우스 아키텍처</div>
@@ -1480,12 +453,10 @@
             </article>
 
 <article class="project">
-              <div class="project-index">03</div>
+              <div class="project-index">04</div>
 
               <div>
-                <h3 class="project-title">
-                  AI 경영진 KPI 인텔리전스 플랫폼
-                </h3>
+                <h3 class="project-title">AI 기반 경영 KPI 인텔리전스 플랫폼 <span class="project-title-sub">AI Executive KPI Intelligence Micro-SaaS</span></h3>
 
                 <div class="project-meta">
                   <span class="meta-badge meta-type">
@@ -1539,233 +510,112 @@
                 </svg>
                 <span>GitHub 저장소 ↗</span>
                   </a>
+                <a class="project-link secondary" href="../projects/ai-executive-kpi-intelligence-micro-saas/?lang=ko">사례 연구 보기 →</a>
                 </div>
               </div>
 
               <div class="project-thumb">
-                <a
-
-                  class="project-image-link"
-
-                  href="../img/ai-kpi-intelligence.jpg"
-
-                  target="_blank"
-
-                  rel="noreferrer"
-
-                  aria-label="AI KPI 플랫폼 이미지를 새 탭에서 열기"
-
-                >
-
-                  <img
-
-                    src="../img/ai-kpi-intelligence.jpg"
-                  alt="AI 경영진 KPI 인텔리전스 플랫폼"
-
-                    class="project-image project-image-ai"
-
-                    loading="lazy"
-
-                    onload="this.closest('.project-thumb').querySelector('.thumb-fallback').style.display='none';"
-
-                    onerror="this.closest('.project-image-link').style.display='none';"
-
-                  />
-
-                </a>
+                <a class="project-image-link" href="https://raw.githubusercontent.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS/master/docs/End-to-End%20System%20Architecture%20of%20the%20KPI%20Intelligence%20System.png" target="_blank" rel="noopener noreferrer" aria-label="AI 경영진 KPI 인텔리전스 마이크로 SaaS 전체 크기 이미지 열기 (새 탭)"><img src="https://raw.githubusercontent.com/hyuntaepark-gh/AI-Executive-KPI-Intelligence-Micro-SaaS/master/docs/End-to-End%20System%20Architecture%20of%20the%20KPI%20Intelligence%20System.png" alt="AI 기반 경영 KPI 인텔리전스 플랫폼 — 임원 보고서 요청 및 응답 FastAPI 문서 화면" class="project-image" loading="lazy" decoding="async" /></a>
                 <div class="thumb-fallback">AI KPI 플랫폼</div>
               </div>
             </article>
 
 <article class="project">
-              <div class="project-index">04</div>
-
+              <div class="project-index">05</div>
               <div>
-                <h3 class="project-title">
-                  Olist 비즈니스 KPI 분석
-                </h3>
-
+                <h3 class="project-title">고급 LLM 기반 과학 연구 시스템 <span class="project-title-sub">Advanced LLM Scientific Research System</span></h3>
                 <div class="project-meta">
-                  <span class="meta-badge meta-type">
-                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M4 4h6v6H4V4Zm10 0h6v6h-6V4ZM4 14h6v6H4v-6Zm10 0h6v6h-6v-6Z"/>
-                  </svg>
-                    <span>SQL 분석</span>
-                  </span>
-
-                  <span class="meta-badge meta-scope">
-                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0H5Z"/>
-                  </svg>
-                    <span>개인 프로젝트</span>
-                  </span>
-
-                  <span class="meta-badge meta-year">
-                    <svg class="meta-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2Zm13 8H4v10h16V10ZM4 8h16V6H4v2Z"/>
-                  </svg>
-                    <span>2026</span>
-                  </span>
+                  <span class="meta-badge meta-type"><span>연구 &amp; 실험 프로젝트</span></span>
+                  <span class="meta-badge meta-scope"><span>개인 프로젝트</span></span>
+                  <span class="meta-badge meta-year"><span>2026</span></span>
                 </div>
-
-                <p class="project-copy">
-                  매출 변동 요인, 고객 유지율, 주문 생애주기, 배송 성과 및 판매자 리스크를 PostgreSQL로 분석한 프로젝트입니다.
-                </p>
-
+                <p class="project-copy">BM25/TF-IDF 어휘 검색, 시맨틱 하이브리드 검색, RAG 및 근거 검증을 결합한 재현 가능한 LLM 과학 문헌 연구 시스템입니다.</p>
                 <ul class="project-points">
-                  <li>코호트 유지율 및 주문 단계별 퍼널 분석 수행</li>
-                  <li>배송 지연과 고객 리뷰 평가 간 관계 분석</li>
-                  <li>판매자 및 운영 리스크 패턴 도출</li>
+                  <li>BM25, TF-IDF 및 시맨틱 랭킹을 결합한 하이브리드 정보검색 실험.</li>
+                  <li>근거 검증 및 인용 기반 RAG 종합 분석 워크플로.</li>
                 </ul>
-
-                <div class="stack" aria-label="Project technologies">
-                  <div class="project-tech-chip" style="--tech-color:#2465a1"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-sql"></use></svg></div><b class="project-tech-name">Advanced SQL</b></div>
-                  <div class="project-tech-chip" style="--tech-color:#7754c5"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-cohort"></use></svg></div><b class="project-tech-name">Cohort Analysis</b></div>
-                  <div class="project-tech-chip" style="--tech-color:#2876ad"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-funnel"></use></svg></div><b class="project-tech-name">Funnel Analysis</b></div>
-                  <div class="project-tech-chip" style="--tech-color:#336791"><div class="project-tech-icon-box"><svg class="project-tech-icon" aria-hidden="true" focusable="false"><use href="#tech-postgres"></use></svg></div><b class="project-tech-name">PostgreSQL</b></div>
+                <div class="stack" aria-label="프로젝트 기술 스택">
+                  <span>Python</span><span>RAG</span><span>Information Retrieval</span><span>BM25</span><span>TF-IDF</span><span>LLM</span>
                 </div>
-
                 <div class="project-links">
-                  <a
-                    class="project-link primary"
-                    href="https://github.com/hyuntaepark-gh/olist-sql-analytics"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    <svg class="project-button-icon" viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M12 .7C5.65.7.5 5.85.5 12.2c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55v-2.02c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.98 10.98 0 0 1 5.75 0c2.19-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.16v3.07c0 .3.21.66.79.55a11.51 11.51 0 0 0 7.85-10.91C23.5 5.85 18.35.7 12 .7Z"/>
-                </svg>
-                <span>GitHub 저장소 ↗</span>
-                  </a>
+                  <a class="project-link secondary" href="../projects/scientific-literature-research-framework/?lang=ko"><span>사례 연구 →</span></a>
+                  <a class="project-link primary" href="https://github.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System" target="_blank" rel="noreferrer"><span>GitHub 저장소 ↗</span></a>
                 </div>
               </div>
-
-              <div class="project-thumb">
-                <a
-
-                  class="project-image-link"
-
-                  href="../img/olist-sql-analytics.jpg"
-
-                  target="_blank"
-
-                  rel="noreferrer"
-
-                  aria-label="Olist SQL 분석 이미지를 새 탭에서 열기"
-
-                >
-
-                  <img
-
-                    src="../img/olist-sql-analytics.jpg"
-                  alt="Olist SQL 분석 화면"
-
-                    class="project-image project-image-olist"
-
-                    loading="lazy"
-
-                    onload="this.closest('.project-thumb').querySelector('.thumb-fallback').style.display='none';"
-
-                    onerror="this.closest('.project-image-link').style.display='none';"
-
-                  />
-
-                </a>
-                <div class="thumb-fallback">SQL Analytics</div>
-              </div>
-            </article>
-</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="strength">
-      <div class="wrap section-grid">
-        <div class="section-label">02 / 전문 분야</div>
-
-        <div>
-          <h2 class="section-title">핵심 전문 분야.</h2>
-
-          <div class="strength-list">
-            <article class="strength-row">
-              <div class="strength-number">01</div>
-              <div class="strength-name">데이터 인프라·모델링</div>
-              <div class="strength-description">
-                차원 모델링, 스테이징 레이어, 스타 스키마, 재사용 가능한 SQL 변환 및 리포팅용 KPI 데이터 마트를 설계.
-              </div>
+              <div class="project-thumb"><a class="project-image-link" href="https://raw.githubusercontent.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System/main/images/01_Scientific_Research_System_Architecture.png" target="_blank" rel="noopener noreferrer" aria-label="고급 LLM 과학 문헌 연구 시스템 전체 크기 이미지 열기 (새 탭)"><img src="https://raw.githubusercontent.com/hyuntaepark-gh/Advanced-LLM-Scientific-Research-System/main/images/01_Scientific_Research_System_Architecture.png" alt="고급 LLM 기반 과학 연구 시스템" class="project-image" loading="lazy" decoding="async" /></a></div>
             </article>
 
-            <article class="strength-row">
-              <div class="strength-number">02</div>
-              <div class="strength-name">비즈니스 분석</div>
-              <div class="strength-description">
-                매출 변동 요인, 코호트, 퍼널, 운영 지표, 비즈니스 보고 및 근본 원인 분석을 수행.
-              </div>
-            </article>
-
-            <article class="strength-row">
-              <div class="strength-number">03</div>
-              <div class="strength-name">분석 제품 개발</div>
-              <div class="strength-description">
-                FastAPI 서비스, 반응형 인터페이스, 실시간 API 및 AI 기반 리포팅 워크플로를 개발.
-              </div>
-            </article>
+          </div>
+          <div class="projects-footer-cta">
+            <a class="project-link primary" href="../projects/?lang=ko"><span>전체 18개 프로젝트 보기 →</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="career">
-      <div class="wrap section-grid">
-        <div class="section-label">03 / 경력</div>
+    
 
-        <div>
+
+    <section id="career" data-scene="02">
+      <div class="wrap section-grid">
+        <div class="section-label">02 / 경력</div>
+
+        <div class="home-exp-main">
           <h2 class="section-title">실무 경력.</h2>
 
-          <div class="career-list">
-            <article class="career-row">
-              <div class="career-company-block">
-                <div class="career-logo-wrap">
+          <div class="home-exp-body">
+            <div class="home-exp-company-header ui-org-header">
+              <div class="home-exp-company-left ui-org-group">
+                <div class="home-exp-logo-wrap ui-org-logo">
                   <img
-                    class="career-logo"
+                    class="home-exp-logo"
                     src="../img/grandsk-logo.png"
-                    alt="Grand SK Corp. / H Mart logo"
-                    onerror="this.parentElement.style.display='none';"
-                  />
+                    alt="그랜드 에스케이 (H마트) (Grand SK Corp. (H Mart)) 로고" width="200" height="200" />
                 </div>
 
-                <div class="career-company-copy">
-                  <div class="career-company">
-                    그렌드 에스케이
-                    <span class="career-company-note">(H 마트)</span>
-                    <span class="career-role-title">
-                      인사팀 대리 /<br />
-                      자산 관리 보조
-                    </span>
-                  </div>
+                <div class="home-exp-company-info ui-org-info">
+                  <h3 class="home-exp-company-name ui-org-name">그랜드 에스케이 (H마트) <span class="home-exp-company-affil ui-org-sub exp-bilingual-sub">Grand SK Corp. (H Mart)</span></h3>
+                  <p class="home-exp-company-meta ui-org-meta">정규직 · East Rutherford, NJ · 대면 근무</p>
                 </div>
               </div>
 
-              <div class="career-description">
-                <div class="career-focus">
-                  인사 운영 · HRIS·리포팅 · 자산 관리
-                </div>
-
-                <ul class="career-highlights">
-                  <li>
-                    HRIS 및 임직원 데이터를 관리하고 근태·휴가·복리후생·온보딩·채용·급여 업무를 지원.
-                  </li>
-                  <li>
-                    임직원 성과 데이터와 운영 지표를 분석해 경영진 보고 및 의사결정을 지원.
-                  </li>
-                  <li>
-                    시설 유지보수, 협력업체, 인허가, 보안 시스템, 차량 운영, 사무실·창고 개선 프로젝트를 조율.
-                  </li>
-                </ul>
+              <div class="home-exp-company-dates ui-date-stack">
+                <span class="ui-date-pill home-date-pill home-exp-overall-period"><svg class="home-date-pill-icon home-exp-cal-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5.5 1.8v2.4M10.5 1.8v2.4M2 6.5h12"/></svg><span>2021년 10월 – 2022년 10월</span></span>
+                <span class="home-exp-overall-duration ui-date-duration">1년</span>
+                <a class="ui-location-pill" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+SK+Corp.+H+Mart+East+Rutherford,+NJ" target="_blank" rel="noopener noreferrer" data-no-transition="true" data-loc-badge="grandsk" aria-label="Google 지도에서 그랜드 에스케이 (H마트) (Grand SK Corp. (H Mart)), 뉴저지주 이스트 러더퍼드 위치 열기 (새 탭)"><svg class="ui-location-pin" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14.5s4.8-4.2 4.8-7.7a4.8 4.8 0 1 0-9.6 0c0 3.5 4.8 7.7 4.8 7.7z"/><circle cx="8" cy="6.8" r="1.7"/></svg><span data-loc-label>뉴저지주 이스트 러더퍼드</span><svg class="ui-location-ext" viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 3.2h6.6v6.6"/><path d="M12.8 3.2 6.8 9.2"/><path d="M10.8 9.6v2.6a1 1 0 0 1-1 1H3.8a1 1 0 0 1-1-1V6.2a1 1 0 0 1 1-1h2.6"/></svg></a>
               </div>
+            </div>
 
-              <div class="career-period">2021–2022</div>
+            <article class="home-exp-role">
+              <div class="home-exp-role-head">
+                <h4 class="home-exp-role-title"><span class="exp-role-main"><span class="exp-role-func">인사 관리</span><span class="exp-rank-badge">대리</span></span><span class="exp-role-sub">Assistant Manager, Human Resources</span></h4>
+                <span class="ui-date-pill ui-date-pill--compact home-exp-role-date"><svg class="ui-date-pill-icon home-date-pill-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5.5 1.8v2.4M10.5 1.8v2.4M2 6.5h12"/></svg><span>2021년 10월 – 2022년 10월 · 1년</span></span>
+              </div>
+              <p class="home-exp-role-desc">인사정보시스템(HRIS) 및 직원 데이터 관리, 인력 데이터 분석, 경영 보고 및 인사 운영.</p>
+              <ul class="home-exp-skills" aria-label="인사 직무 핵심 역량">
+                <li>인사정보시스템(HRIS)</li>
+                <li>데이터 관리</li>
+                <li>인력 데이터 분석</li>
+                <li>경영 보고</li>
+              </ul>
             </article>
+
+            <article class="home-exp-role">
+              <div class="home-exp-role-head">
+                <h4 class="home-exp-role-title"><span class="exp-role-main"><span class="exp-role-func">자산 관리 및 총무</span><span class="exp-rank-badge">대리</span></span><span class="exp-role-sub">Assistant Manager, Property Management &amp; Administration</span></h4>
+                <span class="ui-date-pill ui-date-pill--compact home-exp-role-date"><svg class="ui-date-pill-icon home-date-pill-icon" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5.5 1.8v2.4M10.5 1.8v2.4M2 6.5h12"/></svg><span>2021년 12월 – 2022년 10월 · 11개월</span></span>
+              </div>
+              <p class="home-exp-role-desc">시설 및 비즈니스 운영, 규제 준수, IT 지원 및 프로젝트 조율.</p>
+              <ul class="home-exp-skills" aria-label="시설 및 행정 직무 핵심 역량">
+                <li>비즈니스 운영</li>
+                <li>규제 준수</li>
+                <li>프로젝트 조율</li>
+              </ul>
+            </article>
+
+            <div class="home-exp-cta">
+              <a class="project-link primary" href="../experience/?lang=ko"><span>전체 경력 보기 →</span></a>
+            </div>
           </div>
         </div>
       </div>
@@ -1775,59 +625,100 @@
 
 
 
-    <section id="education">
+    <section id="education" data-scene="03">
       <div class="wrap section-grid">
-        <div class="section-label">04 / 학력</div>
+        <div class="section-label">03 / 학력</div>
 
-        <div>
+        <div class="home-edu-main">
           <h2 class="section-title">학력 사항.</h2>
 
           <div class="education-list">
-            <article class="education-row">
-              <div class="education-logo education-logo--rutgers" data-fallback="R">
+            <article class="education-row education-row--detailed">
+              <div class="education-logo education-logo--rutgers ui-org-logo" data-fallback="R">
                 <img
                   src="../img/rutgers-logo.png"
-                  alt="Rutgers University logo"
-                  onerror="this.style.display='none';"
-                />
+                  alt="럿거스 대학교 (Rutgers University) 로고" width="400" height="400" />
               </div>
 
-              <div>
-                <div class="education-name">러커스 대학교 </div>
-                <div class="education-degree">
-                  정보기술 및 분석 전공 석사 <br />
-                  세부 집중 분야: 인공지능·머신러닝·데이터 사이언스 <br />
-                  러커스 비즈니스 스쿨
+              <div class="education-body">
+                <div class="education-head-line">
+                  <h3 class="education-name ui-org-name">럿거스 대학교 <span class="edu-university-sub ui-org-sub">(Rutgers University)</span></h3>
+                  <div class="ui-date-stack">
+                    <span class="ui-date-pill home-date-pill"><svg class="home-date-pill-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5.5 1.8v2.4M10.5 1.8v2.4M2 6.5h12"/></svg><span>2025년 8월 – 2026년 12월</span></span>
+                    <a class="ui-location-pill" href="https://www.google.com/maps/search/?api=1&amp;query=Rutgers+Business+School,+1+Washington+Park,+Newark,+NJ+07102" target="_blank" rel="noopener noreferrer" data-no-transition="true" data-loc-badge="rutgers" aria-label="Google 지도에서 럿거스 경영대학 (Rutgers Business School, RBS), 뉴저지주 뉴어크 위치 열기 (새 탭)"><svg class="ui-location-pin" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14.5s4.8-4.2 4.8-7.7a4.8 4.8 0 1 0-9.6 0c0 3.5 4.8 7.7 4.8 7.7z"/><circle cx="8" cy="6.8" r="1.7"/></svg><span data-loc-label>뉴저지주 뉴어크</span><svg class="ui-location-ext" viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 3.2h6.6v6.6"/><path d="M12.8 3.2 6.8 9.2"/><path d="M10.8 9.6v2.6a1 1 0 0 1-1 1H3.8a1 1 0 0 1-1-1V6.2a1 1 0 0 1 1-1h2.6"/></svg></a>
+                  </div>
                 </div>
+                <p class="home-edu-degree">정보기술 및 분석 석사 (M.S. in Information Technology and Analytics, MITA)</p>
+                <p class="home-edu-school">럿거스 경영대학 <span class="edu-school-sub">(Rutgers Business School, RBS)</span></p>
+                <dl class="home-edu-meta">
+                  <div class="home-edu-meta-row">
+                    <dt class="home-edu-meta-label ui-meta-label">전공 분야</dt>
+                    <dd class="home-edu-meta-value">인공지능 (AI) · 머신러닝 (ML) · 데이터 사이언스</dd>
+                  </div>
+                </dl>
+                <p class="home-edu-highlight"><svg class="home-edu-highlight-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1.6 13 3.6v4.1c0 3.2-2.1 5.6-5 6.7-2.9-1.1-5-3.5-5-6.7V3.6L8 1.6z"/><path d="m5.8 8.1 1.5 1.5 3.1-3.2"/></svg><span>STEM 지정 대학원 과정</span></p>
               </div>
             </article>
 
-            <article class="education-row">
-              <div class="education-logo education-logo--baruch" data-fallback="B">
+            <article class="education-row education-row--detailed">
+              <div class="education-logo education-logo--baruch ui-org-logo" data-fallback="B">
                 <img
                   src="../img/baruch-logo.png"
-                  alt="Baruch College logo"
-                  onerror="this.style.display='none';"
-                />
+                  alt="버룩 칼리지 (Baruch College) 로고" width="416" height="416" />
               </div>
 
-              <div>
-                <div class="education-name education-name-cuny">버룩 컬리지 - 뉴욕 시립 대학교 (CUNY)</div>
-                <div class="education-degree">
-                  경영학 학사 (마케팅 경영 전공)<br />
-                  세부전공: 마케팅 분석 <br />
-                  지클린 비즈니스 스쿨
+              <div class="education-body">
+                <div class="education-head-line">
+                  <h3 class="education-name education-name-cuny ui-org-name">버룩 칼리지 <span class="edu-university-sub ui-org-sub">(Baruch College)</span><span class="edu-university-affil"> — 뉴욕시립대학교 <span class="edu-university-sub ui-org-sub">(CUNY)</span></span></h3>
+                  <div class="ui-date-stack">
+                    <span class="ui-date-pill home-date-pill"><svg class="home-date-pill-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M5.5 1.8v2.4M10.5 1.8v2.4M2 6.5h12"/></svg><span>2016년 9월 – 2021년 8월</span></span>
+                    <a class="ui-location-pill" href="https://www.google.com/maps/search/?api=1&amp;query=Zicklin+School+of+Business,+Baruch+College,+New+York,+NY+10010" target="_blank" rel="noopener noreferrer" data-no-transition="true" data-loc-badge="baruch" aria-label="Google 지도에서 지클린 경영대학 (Zicklin School of Business), 버룩 칼리지 (Baruch College), 뉴욕주 뉴욕 위치 열기 (새 탭)"><svg class="ui-location-pin" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14.5s4.8-4.2 4.8-7.7a4.8 4.8 0 1 0-9.6 0c0 3.5 4.8 7.7 4.8 7.7z"/><circle cx="8" cy="6.8" r="1.7"/></svg><span data-loc-label>뉴욕주 뉴욕</span><svg class="ui-location-ext" viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.2 3.2h6.6v6.6"/><path d="M12.8 3.2 6.8 9.2"/><path d="M10.8 9.6v2.6a1 1 0 0 1-1 1H3.8a1 1 0 0 1-1-1V6.2a1 1 0 0 1 1-1h2.6"/></svg></a>
+                  </div>
                 </div>
+                <p class="home-edu-degree">경영학 학사 (BBA in Marketing Management)</p>
+                <p class="home-edu-school">지클린 경영대학 <span class="edu-school-sub">(Zicklin School of Business)</span></p>
+                <dl class="home-edu-meta">
+                  <div class="home-edu-meta-row">
+                    <dt class="home-edu-meta-label ui-meta-label">세부 전공</dt>
+                    <dd class="home-edu-meta-value">마케팅 분석</dd>
+                  </div>
+                  <div class="home-edu-meta-row">
+                    <dt class="home-edu-meta-label ui-meta-label">부전공</dt>
+                    <dd class="home-edu-meta-value">정보기술 및 사회적 책임</dd>
+                  </div>
+                </dl>
+                <p class="home-edu-highlight"><svg class="home-edu-highlight-icon" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="5.8" r="3.6"/><path d="M6.1 9 5.1 14.2 8 12.6l2.9 1.6L9.9 9"/></svg><span>Dean's List (학업 우수자 명단) · 2020년 가을 · 2021년 봄</span></p>
               </div>
             </article>
+          </div>
+          <div class="home-edu-cta">
+            <a class="project-link primary" href="../education/?lang=ko"><span>전체 학력 보기 →</span></a>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="skills">
-      <!-- Self-contained SVGs. Some brand icons: Font Awesome Free by Fonticons, CC BY 4.0. -->
-      <svg class="tech-icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs>
+    <section id="certifications" data-scene="04" class="home-cert-section">
+      <div class="wrap section-grid">
+        <div class="section-label">04 / 자격증</div>
+        <div class="home-cert-main">
+          <div class="home-cert-head">
+            <h2 class="section-title">자격증 및 전문 역량 개발.</h2>
+            <p class="home-cert-intro">데이터 분석, BI, 프로그래밍, 비즈니스 운영 역량을 확장하기 위해 이수한 주요 자격증 및 교육 과정입니다.</p>
+            <p class="home-cert-count" data-cert-home-count></p>
+          </div>
+          <div class="home-cert-grid" data-cert-home-mount></div>
+          <noscript><p class="home-cert-noscript"><a href="../certifications/?lang=ko">전체 자격증 보기 →</a></p></noscript>
+          <div class="home-cert-cta">
+            <a class="project-link primary" href="../certifications/?lang=ko"><span>전체 자격증 보기 →</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" data-scene="05">
+  <!-- Self-contained SVGs. Some brand icons: Font Awesome Free by Fonticons, CC BY 4.0. -->
+  <svg class="tech-icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs>
 
 <symbol id="tech-mlb" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7.4 4.2c2.4 3 2.4 12.6 0 15.6M16.6 4.2c-2.4 3-2.4 12.6 0 15.6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="1.6 1.4" stroke-linecap="round"/></symbol>
 <symbol id="tech-cohort" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="2.5"/><circle cx="17.5" cy="9" r="2"/><path d="M3.8 19v-2.2a5.2 5.2 0 0 1 10.4 0V19H3.8Zm11-7.7a4.8 4.8 0 0 1 5.4 4.8V19h-4"/></g></symbol>
@@ -1915,81 +806,96 @@
 <symbol id="tech-github" viewbox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></symbol>
 <symbol id="tech-vscode" viewBox="0 0 24 24"><path d="m16 2 5 2v16l-5 2L7.5 14.5 3.7 17 2 15.3 5.7 12 2 8.7 3.7 7l3.8 2.5L16 2Zm0 5.3-5.1 4.7 5.1 4.7V7.3Z" fill="currentColor"/></symbol>
 <symbol id="tech-jupyter" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 8.7c4-2.6 14-2.6 18 0M3 15.3c4 2.6 14 2.6 18 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="5" cy="3" r="1.6" fill="currentColor"/><circle cx="18.5" cy="4" r="1.2" fill="currentColor"/><circle cx="16" cy="21" r="1.8" fill="currentColor"/></symbol>
-      </defs></svg>
-      <div class="wrap section-grid">
-        <div class="section-label">05 / 기술 스택</div>
-        <div>
-          <h2 class="section-title">기술 스택.</h2>
-          <div class="tech-groups">
-            <div class="tech-group">
-              <h3 class="tech-group-heading">프로그래밍 · 데이터 분석</h3>
-              <div class="tech-items">
-                <span class="tech-chip" style="--tech-color:#3776ab"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-python"></use></svg></span><span>Python</span></span>
-                <span class="tech-chip" style="--tech-color:#2465a1"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-sql"></use></svg></span><span>SQL</span></span>
-                <span class="tech-chip" style="--tech-color:#276dc3"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-r"></use></svg></span><span>R</span></span>
-                <span class="tech-chip" style="--tech-color:#684bb5"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-pandas"></use></svg></span><span>Pandas</span></span>
-                <span class="tech-chip" style="--tech-color:#287baa"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-numpy"></use></svg></span><span>NumPy</span></span>
-                <span class="tech-chip" style="--tech-color:#f89939"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-scikit"></use></svg></span><span>Scikit-learn</span></span>
-              </div>
-            </div>
-            <div class="tech-group">
-              <h3 class="tech-group-heading">AI · 머신러닝</h3>
-              <div class="tech-items">
-                <span class="tech-chip" style="--tech-color:#10a37f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-openai"></use></svg></span><span>LLM / OpenAI</span></span>
-                <span class="tech-chip" style="--tech-color:#ee4c2c"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-pytorch"></use></svg></span><span>PyTorch</span></span>
-                <span class="tech-chip" style="--tech-color:#895bd1"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-ml"></use></svg></span><span>Machine Learning</span></span>
-              </div>
-            </div>
-            <div class="tech-group">
-              <h3 class="tech-group-heading">데이터 엔지니어링 · 개발</h3>
-              <div class="tech-items">
-                <span class="tech-chip" style="--tech-color:#336791"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-postgres"></use></svg></span><span>PostgreSQL</span></span>
-                <span class="tech-chip" style="--tech-color:#00758f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-mysql"></use></svg></span><span>MySQL</span></span>
-                <span class="tech-chip" style="--tech-color:#006c7b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-mariadb"></use></svg></span><span>MariaDB</span></span>
-                <span class="tech-chip" style="--tech-color:#009688"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-fastapi"></use></svg></span><span>FastAPI</span></span>
-                <span class="tech-chip" style="--tech-color:#149eca"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-react"></use></svg></span><span>React</span></span>
-                <span class="tech-chip" style="--tech-color:#2496ed"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-docker"></use></svg></span><span>Docker</span></span>
-                <span class="tech-chip" style="--tech-color:#8062c8"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-etl"></use></svg></span><span>ETL / ELT</span></span>
-                <span class="tech-chip" style="--tech-color:#8457bb"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-model"></use></svg></span><span>Data Modeling</span></span>
-                <span class="tech-chip" style="--tech-color:#d69315"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-star"></use></svg></span><span>Star Schema</span></span>
-                <span class="tech-chip" style="--tech-color:#2970bd"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-rest"></use></svg></span><span>REST APIs</span></span>
-                <span class="tech-chip" style="--tech-color:#eb4856"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-streamlit"></use></svg></span><span>Streamlit</span></span>
-              </div>
-            </div>
-            <div class="tech-group">
-              <h3 class="tech-group-heading">클라우드 · 비즈니스 인텔리전스</h3>
-              <div class="tech-items">
-                <span class="tech-chip" style="--tech-color:#e58b0b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-aws"></use></svg></span><span>AWS</span></span>
-                <span class="tech-chip" style="--tech-color:#14a991"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-render"></use></svg></span><span>Render</span></span>
-                <span class="tech-chip" style="--tech-color:#3b424b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-linux"></use></svg></span><span>Linux</span></span>
-                <span class="tech-chip" style="--tech-color:#326a9c"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-tableau"></use></svg></span><span>Tableau</span></span>
-                <span class="tech-chip" style="--tech-color:#c59d02"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-powerbi"></use></svg></span><span>Power BI</span></span>
-                <span class="tech-chip" style="--tech-color:#217346"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-excel"></use></svg></span><span>Excel</span></span>
-                <span class="tech-chip" style="--tech-color:#a87403"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-kpi"></use></svg></span><span>KPI Design</span></span>
-              </div>
-            </div>
-            <div class="tech-group">
-              <h3 class="tech-group-heading">기업 시스템 · 개발 도구</h3>
-              <div class="tech-items">
-                <span class="tech-chip" style="--tech-color:#0a73b8"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-sap"></use></svg></span><span>SAP S/4HANA</span></span>
-                <span class="tech-chip" style="--tech-color:#23a447"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-quickbooks"></use></svg></span><span>QuickBooks</span></span>
-                <span class="tech-chip" style="--tech-color:#f05033"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-git"></use></svg></span><span>Git</span></span>
-                <span class="tech-chip" style="--tech-color:#24292f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-github"></use></svg></span><span>GitHub</span></span>
-                <span class="tech-chip" style="--tech-color:#007acc"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-vscode"></use></svg></span><span>VS Code</span></span>
-                <span class="tech-chip" style="--tech-color:#ed7a1f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-jupyter"></use></svg></span><span>Jupyter</span></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+</defs></svg>
+<div class="wrap section-grid">
+<div class="section-label">05 / 기술 스택</div>
+<div class="home-skills-main">
+<h2 class="section-title">기술 스택.</h2>
+<div class="tech-groups">
+<div class="tech-group" data-home-skill-group="programming">
+<h3 class="tech-group-heading">01 · 프로그래밍 및 데이터 분석</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#2465a1"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-sql"></use></svg></span><span>SQL</span></span>
+<span class="tech-chip" style="--tech-color:#3776ab"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-python"></use></svg></span><span>Python</span></span>
+<span class="tech-chip" style="--tech-color:#276dc3"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-r"></use></svg></span><span>R</span></span>
+<span class="tech-chip" style="--tech-color:#684bb5"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-pandas"></use></svg></span><span>Pandas</span></span>
+<span class="tech-chip" style="--tech-color:#287baa"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-numpy"></use></svg></span><span>NumPy</span></span>
+<span class="tech-chip" style="--tech-color:#f89939"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-scikit"></use></svg></span><span>Scikit-learn</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="engineering">
+<h3 class="tech-group-heading">02 · 애널리틱스 엔지니어링 및 데이터 관리</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#336791"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-postgres"></use></svg></span><span>PostgreSQL</span></span>
+<span class="tech-chip" style="--tech-color:#00758f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-mysql"></use></svg></span><span>MySQL</span></span>
+<span class="tech-chip" style="--tech-color:#006c7b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-mariadb"></use></svg></span><span>MariaDB</span></span>
+</div>
+<p class="tech-group-sublabel">방법론 및 역량</p>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#8062c8"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-etl"></use></svg></span><span>ETL / ELT</span></span>
+<span class="tech-chip" style="--tech-color:#8457bb"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-model"></use></svg></span><span>Dimensional Modeling</span></span>
+<span class="tech-chip" style="--tech-color:#d69315"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-star"></use></svg></span><span>Star Schema</span></span>
+<span class="tech-chip" style="--tech-color:#a87403"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-kpi"></use></svg></span><span>KPI Layers &amp; Validation</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="bi">
+<h3 class="tech-group-heading">03 · 비즈니스 인텔리전스 및 시각화</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#326a9c"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-tableau"></use></svg></span><span>Tableau</span></span>
+<span class="tech-chip" style="--tech-color:#c59d02"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-powerbi"></use></svg></span><span>Power BI</span></span>
+<span class="tech-chip" style="--tech-color:#217346"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-excel"></use></svg></span><span>Microsoft Excel</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="ai">
+<h3 class="tech-group-heading">04 · 응용 AI 및 머신러닝</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#10a37f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-openai"></use></svg></span><span>LLM / OpenAI</span></span>
+<span class="tech-chip" style="--tech-color:#ee4c2c"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-pytorch"></use></svg></span><span>PyTorch</span></span>
+<span class="tech-chip" style="--tech-color:#895bd1"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-ml"></use></svg></span><span>Applied ML Concepts</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="products">
+<h3 class="tech-group-heading">05 · 데이터 제품 및 개발</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#009688"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-fastapi"></use></svg></span><span>FastAPI</span></span>
+<span class="tech-chip" style="--tech-color:#149eca"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-react"></use></svg></span><span>React</span></span>
+<span class="tech-chip" style="--tech-color:#2496ed"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-docker"></use></svg></span><span>Docker</span></span>
+<span class="tech-chip" style="--tech-color:#2970bd"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-rest"></use></svg></span><span>REST APIs</span></span>
+<span class="tech-chip" style="--tech-color:#eb4856"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-streamlit"></use></svg></span><span>Streamlit</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="cloud">
+<h3 class="tech-group-heading">06 · 클라우드 및 개발 환경</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#e58b0b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-aws"></use></svg></span><span>AWS</span></span>
+<span class="tech-chip" style="--tech-color:#14a991"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-render"></use></svg></span><span>Render</span></span>
+<span class="tech-chip" style="--tech-color:#3b424b"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-linux"></use></svg></span><span>Linux</span></span>
+<span class="tech-chip" style="--tech-color:#f05033"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-git"></use></svg></span><span>Git</span></span>
+<span class="tech-chip" style="--tech-color:#24292f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-github"></use></svg></span><span>GitHub</span></span>
+<span class="tech-chip" style="--tech-color:#007acc"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-vscode"></use></svg></span><span>VS Code</span></span>
+<span class="tech-chip" style="--tech-color:#ed7a1f"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-jupyter"></use></svg></span><span>Jupyter</span></span>
+</div>
+</div>
+<div class="tech-group" data-home-skill-group="enterprise">
+<h3 class="tech-group-heading">07 · 엔터프라이즈 및 비즈니스 시스템</h3>
+<div class="tech-items">
+<span class="tech-chip" style="--tech-color:#0a73b8"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-sap"></use></svg></span><span>SAP S/4HANA</span></span>
+<span class="tech-chip" style="--tech-color:#23a447"><span class="tech-icon-box"><svg class="tech-icon" aria-hidden="true" focusable="false"><use href="#tech-quickbooks"></use></svg></span><span>QuickBooks</span></span>
+</div>
+</div>
+</div>
+<div class="home-skills-cta"><a class="project-link primary" href="../tech-stack/?lang=ko"><span>전체 기술 스택 보기 →</span></a></div>
+</div>
+</div>
+</section>
 
-    <section id="contact" class="contact">
+    <section id="contact" data-scene="06" class="contact">
       <div class="wrap section-grid">
         <div class="section-label">06 / 연락처</div>
 
         <div>
-          <h2 class="contact-title">
+          <div class="contact-rule" aria-hidden="true"></div>
+      <h2 class="contact-title">
             함께 이야기해요.
           </h2>
 
@@ -2034,21 +940,20 @@
               <span>Gmail</span>
               <span class="social-arrow">↗</span>
             </a>
-
-            <a
-              class="resume-link"
-              href="../resume.pdf"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <span>영문 이력서</span>
-              <span class="social-arrow">↗</span>
-            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
+
+  <nav class="chapter-rail" aria-label="섹션 탐색" data-chapter-rail>
+      <a class="chapter-rail-link" href="#projects" data-chapter-link="01" title="01 — 프로젝트" aria-label="01 프로젝트" data-chapter-label="프로젝트"><span class="chapter-rail-num">01</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+      <a class="chapter-rail-link" href="#career" data-chapter-link="02" title="02 — 경력" aria-label="02 경력" data-chapter-label="경력"><span class="chapter-rail-num">02</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+      <a class="chapter-rail-link" href="#education" data-chapter-link="03" title="03 — 학력" aria-label="03 학력" data-chapter-label="학력"><span class="chapter-rail-num">03</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+      <a class="chapter-rail-link" href="#certifications" data-chapter-link="04" title="04 — 자격증" aria-label="04 자격증" data-chapter-label="자격증"><span class="chapter-rail-num">04</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+      <a class="chapter-rail-link" href="#skills" data-chapter-link="05" title="05 — 기술 스택" aria-label="05 기술 스택" data-chapter-label="기술 스택"><span class="chapter-rail-num">05</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+      <a class="chapter-rail-link" href="#contact" data-chapter-link="06" title="06 — 연락처" aria-label="06 연락처" data-chapter-label="연락처"><span class="chapter-rail-num">06</span><span class="chapter-rail-dot" aria-hidden="true"></span></a>
+  </nav>
 
   <footer class="footer">
     <div class="wrap footer-inner">
@@ -2057,23 +962,9 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
-    const languageSwitcher = document.getElementById("languageSwitcher");
-    const languageButton = document.getElementById("languageButton");
-
-    languageButton.addEventListener("click", (event) => {
-      event.stopPropagation();
-      const isOpen = languageSwitcher.classList.toggle("open");
-      languageButton.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    document.addEventListener("click", () => {
-      languageSwitcher.classList.remove("open");
-      languageButton.setAttribute("aria-expanded", "false");
-    });
-  </script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/certifications-data.js"></script>
+  <script src="../js/certifications-page.js"></script>
+  <script src="../js/original-site.js"></script>
 </body>
 </html>
